@@ -1,0 +1,1829 @@
+.website {
+  width: 100%;
+  max-width: 1500px;
+  margin: auto;
+  padding: 18px 6.2%;
+  overflow: hidden;
+}
+
+/* NAVBAR */
+.navbar {
+  height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  white-space: nowrap;
+}
+
+.logo span {
+  color: #7560e8;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 27px;
+}
+
+.nav-links a {
+  font-size: 12px;
+  font-weight: 600;
+  transition: color .2s;
+}
+
+.nav-links a:hover {
+  color: #7560e8;
+}
+
+.upload-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #17152b;
+  color: white;
+  padding: 13px 17px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.menu-toggle {
+  display: none;
+  border: none;
+  background: transparent;
+  color: #17152b;
+}
+
+/* HERO */
+.hero {
+  min-height: 490px;
+  background: #e5dfff;
+  border-radius: 25px;
+  padding: 55px 6%;
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  align-items: center;
+  gap: 20px;
+  position: relative;
+}
+
+.hero-content {
+  z-index: 2;
+}
+
+.hero-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255,255,255,.6);
+  border: 1px solid rgba(117,96,232,.15);
+  border-radius: 30px;
+  padding: 8px 13px;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #6252bc;
+  margin-bottom: 22px;
+}
+
+.live-dot {
+  height: 7px;
+  width: 7px;
+  border-radius: 50%;
+  background: #6dca91;
+  box-shadow: 0 0 0 4px #d1f3dd;
+}
+
+.hero h1 {
+  max-width: 570px;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(35px, 4.2vw, 57px);
+  line-height: 1.13;
+  letter-spacing: -1.8px;
+  color: #17152b;
+}
+
+.hero h1 span {
+  color: #7560e8;
+}
+
+.hero-content > p {
+  max-width: 440px;
+  margin-top: 20px;
+  color: #656079;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 25px;
+  flex-wrap: wrap;
+}
+
+.primary-btn, .secondary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 18px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  transition: .25s;
+}
+
+.primary-btn {
+  background: #17152b;
+  color: white;
+}
+
+.primary-btn:hover {
+  background: #7560e8;
+  transform: translateY(-3px);
+}
+
+.secondary-btn {
+  background: white;
+  color: #17152b;
+  border: 1px solid #ded8f5;
+}
+
+.secondary-btn:hover {
+  border-color: #7560e8;
+}
+
+.category-tags {
+  display: flex;
+  gap: 9px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.category-tags button {
+  border: 1px solid #b8addc;
+  background: rgba(255,255,255,.3);
+  color: #524b6d;
+  border-radius: 5px;
+  padding: 7px 11px;
+  font-size: 10px;
+  transition: .2s;
+}
+
+.category-tags button:hover {
+  background: #17152b;
+  color: white;
+  border-color: #17152b;
+}
+
+/* PHONE MOCKUP */
+.hero-visual {
+  min-height: 410px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.phone {
+  width: 220px;
+  height: 405px;
+  padding: 8px;
+  border: 5px solid #252438;
+  border-radius: 37px;
+  background: #252438;
+  transform: rotate(-9deg);
+  position: relative;
+  z-index: 2;
+  box-shadow:
+    16px 24px 45px rgba(49, 38, 95, .24),
+    inset 0 0 0 1px #aaa6b8;
+  animation: phoneFloat 4s ease-in-out infinite;
+}
+
+.phone-screen {
+  height: 100%;
+  width: 100%;
+  background: #fff;
+  border-radius: 28px;
+  overflow: hidden;
+  padding: 13px 11px;
+  position: relative;
+}
+
+.phone-island {
+  position: absolute;
+  width: 75px;
+  height: 20px;
+  background: #17152b;
+  top: 5px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 20px;
+  z-index: 3;
+}
+
+.phone-status {
+  display: flex;
+  justify-content: space-between;
+  font-size: 8px;
+  font-weight: 700;
+  padding: 2px 3px;
+}
+
+.phone-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 25px;
+}
+
+.mini-logo {
+  color: #7560e8;
+  font-size: 18px;
+  font-weight: 900;
+}
+
+.phone-avatar {
+  background: #e5dfff;
+  color: #6552ce;
+  width: 25px;
+  height: 25px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.phone-welcome {
+  margin-top: 22px;
+}
+
+.phone-welcome small {
+  color: #88849b;
+  font-size: 8px;
+}
+
+.phone-welcome h3 {
+  font-size: 17px;
+  line-height: 1.3;
+  margin-top: 5px;
+}
+
+.phone-search {
+  margin-top: 15px;
+  height: 32px;
+  background: #f4f2fa;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0 9px;
+  color: #77738b;
+  font-size: 8px;
+}
+
+.phone-section-title {
+  font-size: 10px;
+  font-weight: 800;
+  margin-top: 21px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.phone-section-title span {
+  color: #7560e8;
+  font-size: 8px;
+}
+
+.phone-job {
+  margin-top: 11px;
+  padding: 10px 7px;
+  border: 1px solid #eeedf4;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.phone-job strong {
+  font-size: 8px;
+  display: block;
+}
+
+.phone-job small {
+  display: block;
+  font-size: 7px;
+  color: #8a879b;
+  margin-top: 4px;
+}
+
+.phone-job > svg {
+  margin-left: auto;
+  color: #77738b;
+}
+
+.phone-company {
+  width: 25px;
+  height: 25px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 6px;
+  font-weight: 900;
+  font-size: 12px;
+}
+
+.google { background: #e7f0ff; color: #4285F4; }
+.microsoft { background: #e1f5ff; color: #00A4EF; }
+.adobe { background: #ffe6e6; color: #EB1000; }
+
+.phone-bottom {
+  position: absolute;
+  bottom: 5px;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  padding: 10px;
+  border-top: 1px solid #eee;
+  color: #7560e8;
+  background: white;
+}
+
+@keyframes phoneFloat {
+  0%, 100% { transform: rotate(-9deg) translateY(0); }
+  50% { transform: rotate(-9deg) translateY(-10px); }
+}
+
+.decoration-star {
+  position: absolute;
+  color: #7865ce;
+  font-size: 55px;
+}
+
+.star-one {
+  top: 20px;
+  right: 10%;
+}
+
+.star-two {
+  bottom: 28px;
+  left: 2%;
+}
+
+.floating-card {
+  position: absolute;
+  z-index: 3;
+  background: rgba(255,255,255,.76);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,.7);
+  box-shadow: 0 12px 35px rgba(68,51,120,.1);
+  border-radius: 13px;
+  width: 145px;
+  padding: 15px;
+  text-align: center;
+}
+
+.floating-card h3 {
+  font-size: 18px;
+  margin-top: 7px;
+}
+
+.floating-card small {
+  font-size: 9px;
+  color: #77738b;
+}
+
+.companies-card {
+  top: 35px;
+  right: -4%;
+}
+
+.rating-card {
+  bottom: 30px;
+  right: -4%;
+}
+
+.floating-icon {
+  color: #6652d0;
+  font-size: 20px;
+}
+
+.floating-icon.yellow {
+  color: #e3a900;
+}
+
+/* TRENDING JOBS */
+.trending-section {
+  margin-top: 55px;
+  padding-bottom: 30px;
+}
+
+.trending-header {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.section-label {
+  font-size: 10px;
+  color: #7560e8;
+  letter-spacing: 1.5px;
+  font-weight: 800;
+}
+
+.trending-header h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 29px;
+  margin-top: 8px;
+}
+
+.trending-header p {
+  color: #88849b;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+.view-all {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #7560e8;
+  padding-bottom: 5px;
+}
+
+.job-search {
+  display: flex;
+  gap: 12px;
+  padding: 15px;
+  background: white;
+  border: 1px solid #ece9f5;
+  border-radius: 12px;
+  margin-top: 25px;
+  box-shadow: 0 5px 20px rgba(40,30,80,.035);
+}
+
+.search-input {
+  flex: 1;
+  min-width: 0;
+  height: 45px;
+  border: 1px solid #e8e5ef;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  padding: 0 12px;
+  gap: 10px;
+  color: #8d89a0;
+}
+
+.search-input input {
+  border: none;
+  outline: none;
+  background: transparent;
+  width: 100%;
+  color: #17152b;
+  font-size: 12px;
+}
+
+.search-btn {
+  background: #17152b;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  padding: 0 23px;
+  font-size: 12px;
+  font-weight: 700;
+  transition: .2s;
+}
+
+.search-btn:hover {
+  background: #7560e8;
+}
+
+/* JOB CARDS */
+.jobs-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 15px;
+  margin-top: 23px;
+}
+
+.job-card {
+  background: white;
+  border: 1px solid #eeecf4;
+  border-radius: 12px;
+  padding: 17px 14px;
+  min-width: 0;
+  transition: .25s;
+}
+
+.job-card:hover {
+  transform: translateY(-6px);
+  border-color: #bdb0fa;
+  box-shadow: 0 14px 30px rgba(71,54,137,.09);
+}
+
+.job-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.company-logo {
+  width: 38px;
+  height: 38px;
+  border-radius: 9px;
+  background: #f5f4fa;
+  display: grid;
+  place-items: center;
+  font-size: 24px;
+  font-weight: 900;
+}
+
+.save-btn {
+  border: none;
+  background: transparent;
+  color: #aaa6b8;
+  display: grid;
+  place-items: center;
+}
+
+.save-btn.saved {
+  color: #7560e8;
+}
+
+.job-tags {
+  display: flex;
+  gap: 5px;
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+
+.job-tags span {
+  font-size: 8px;
+  font-weight: 700;
+  background: #e9f8e9;
+  color: #368d52;
+  padding: 5px 7px;
+  border-radius: 4px;
+}
+
+.job-tags span:last-child {
+  background: #f0edff;
+  color: #715bd0;
+}
+
+.job-card h3 {
+  font-size: 13px;
+  margin-top: 15px;
+  line-height: 1.4;
+}
+
+.company-name {
+  color: #817c91;
+  font-size: 10px;
+  margin-top: 5px;
+}
+
+.job-location {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 9px;
+  color: #77738b;
+  margin-top: 16px;
+}
+
+.job-card-bottom {
+  border-top: 1px solid #f0eef5;
+  margin-top: 15px;
+  padding-top: 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.job-card-bottom strong {
+  font-size: 11px;
+}
+
+.apply-btn {
+  width: 100%;
+  border: 1px solid #242138;
+  background: white;
+  border-radius: 6px;
+  padding: 9px 5px;
+  font-size: 10px;
+  font-weight: 700;
+  transition: .2s;
+}
+
+.apply-btn:hover {
+  background: #17152b;
+  color: white;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 15px;
+  color: #77738b;
+}
+
+.empty-state h3 {
+  color: #17152b;
+  margin-top: 12px;
+}
+
+.empty-state p {
+  font-size: 12px;
+  margin-top: 6px;
+}
+
+/* FOOTER */
+.footer {
+  border-top: 1px solid #e9e6f0;
+  padding: 30px 0;
+  margin-top: 25px;
+}
+
+.footer p {
+  color: #77738b;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+.footer > span {
+  display: block;
+  font-size: 10px;
+  color: #9995a7;
+  margin-top: 18px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 1100px) {
+  .website {
+    padding: 15px 4%;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  .jobs-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .floating-card {
+    right: -2%;
+  }
+}
+
+@media (max-width: 800px) {
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 75px;
+    left: 4%;
+    right: 4%;
+    background: white;
+    border: 1px solid #eee;
+    box-shadow: 0 10px 30px rgba(0,0,0,.08);
+    border-radius: 12px;
+    padding: 20px;
+    z-index: 10;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+    margin-left: auto;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 40px 7%;
+  }
+
+  .hero-visual {
+    min-height: 440px;
+  }
+
+  .floating-card {
+    right: 3%;
+  }
+
+  .jobs-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .website {
+    padding: 10px 4%;
+  }
+
+  .navbar {
+    height: 60px;
+  }
+
+  .logo {
+    font-size: 20px;
+  }
+
+  .upload-btn {
+    padding: 10px;
+    font-size: 10px;
+  }
+
+  .hero {
+    padding: 35px 6%;
+    border-radius: 17px;
+  }
+
+  .hero h1 {
+    font-size: 37px;
+  }
+
+  .hero-content > p {
+    font-size: 12px;
+  }
+
+  .hero-visual {
+    min-height: 420px;
+  }
+
+  .phone {
+    width: 195px;
+    height: 370px;
+  }
+
+  .floating-card {
+    width: 115px;
+    padding: 11px 7px;
+  }
+
+  .floating-card h3 {
+    font-size: 15px;
+  }
+
+  .trending-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .trending-header h2 {
+    font-size: 25px;
+  }
+
+  .job-search {
+    flex-direction: column;
+  }
+
+  .search-btn {
+    height: 44px;
+  }
+
+  .jobs-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .job-card {
+    padding: 18px;
+  }
+}
+
+/* ==========================================
+   CAREERCONNECT - IPHONE DUO FOLDABLE DESIGN
+========================================== */
+
+.duo-device {
+  width: 355px;
+  height: 325px;
+  display: flex;
+  align-items: stretch;
+  position: relative;
+  margin-right: 65px;
+  padding: 7px;
+
+  border-radius: 30px;
+
+  background: linear-gradient(
+    135deg,
+    #d8d8e2,
+    #484858 45%,
+    #aaaab9
+  );
+
+  box-shadow:
+    0 25px 50px rgba(35, 25, 75, .27),
+    inset 0 0 0 2px #e3e1eb;
+
+  transform: rotate(-7deg);
+  animation: duoFloat 4s ease-in-out infinite;
+  z-index: 2;
+}
+
+.duo-panel {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  padding: 13px 9px;
+
+  background: linear-gradient(
+    145deg,
+    #ffffff,
+    #f3efff
+  );
+
+  position: relative;
+  overflow: hidden;
+}
+
+.duo-left {
+  border-radius: 23px 4px 4px 23px;
+  padding: 14px 11px;
+}
+
+.duo-right {
+  border-radius: 4px 23px 23px 4px;
+  padding: 14px 9px;
+}
+
+/* CENTRAL HINGE */
+
+.duo-hinge {
+  width: 7px;
+  flex-shrink: 0;
+
+  background: linear-gradient(
+    90deg,
+    #22212e,
+    #9998a8,
+    #252432
+  );
+
+  box-shadow: 0 0 5px rgba(0,0,0,.3);
+  z-index: 3;
+}
+
+/* LEFT DISPLAY */
+
+.duo-status {
+  display: flex;
+  justify-content: space-between;
+  font-size: 7px;
+  font-weight: 800;
+  color: #252238;
+}
+
+.duo-brand {
+  margin-top: 25px;
+  font-size: 14px;
+  font-weight: 900;
+  letter-spacing: -1px;
+}
+
+.duo-brand span {
+  color: #7560e8;
+}
+
+.duo-welcome {
+  margin-top: 22px;
+}
+
+.duo-welcome small {
+  font-size: 7px;
+  letter-spacing: 1px;
+  color: #88849b;
+  font-weight: 800;
+}
+
+.duo-welcome h2 {
+  margin-top: 10px;
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  line-height: 1.12;
+  color: #17152b;
+}
+
+.duo-welcome h2 span {
+  color: #7560e8;
+}
+
+.duo-welcome p {
+  font-size: 8px;
+  color: #77738b;
+  line-height: 1.7;
+  margin-top: 12px;
+}
+
+.duo-explore {
+  display: inline-block;
+  background: #7560e8;
+  color: white;
+  border-radius: 7px;
+  padding: 9px 12px;
+  font-size: 9px;
+  font-weight: 800;
+  margin-top: 17px;
+}
+
+.duo-bottom-label {
+  position: absolute;
+  bottom: 14px;
+  font-size: 6px;
+  color: #8c81c4;
+  letter-spacing: 1px;
+  font-weight: 800;
+}
+
+/* RIGHT DISPLAY */
+
+.duo-profile {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.duo-avatar {
+  height: 22px;
+  width: 22px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #e5dfff;
+  color: #7560e8;
+}
+
+.duo-search {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+
+  background: white;
+  border: 1px solid #ece8f8;
+
+  padding: 9px 7px;
+  border-radius: 7px;
+
+  font-size: 7px;
+  color: #9994aa;
+  margin-top: 15px;
+}
+
+.duo-jobs-title {
+  font-size: 9px;
+  font-weight: 800;
+  margin: 16px 0 9px;
+}
+
+/* COMPANY JOB CARDS */
+
+.duo-job-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  padding: 9px 5px;
+
+  background: white;
+  border: 1px solid #eeebf6;
+  border-radius: 8px;
+
+  margin-top: 7px;
+}
+
+.duo-company {
+  height: 24px;
+  width: 24px;
+  flex-shrink: 0;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.duo-job-item > div:nth-child(2) {
+  min-width: 0;
+}
+
+.duo-job-item strong {
+  display: block;
+  font-size: 7px;
+  white-space: nowrap;
+}
+
+.duo-job-item small {
+  display: block;
+  font-size: 6px;
+  color: #88849b;
+  margin-top: 3px;
+  white-space: nowrap;
+}
+
+.duo-job-item span {
+  display: inline-block;
+  font-size: 6px;
+  color: #6652ce;
+  background: #f0edff;
+  border-radius: 4px;
+  padding: 3px 5px;
+  margin-top: 4px;
+}
+
+/* COMPANY COLORS */
+
+.duo-company.google {
+  background: #e7f0ff;
+  color: #4285F4;
+}
+
+.duo-company.microsoft {
+  background: #e1f5ff;
+  color: #00A4EF;
+}
+
+.duo-company.adobe {
+  background: #ffe6e6;
+  color: #EB1000;
+}
+
+/* BOTTOM NAVIGATION */
+
+.duo-navigation {
+  display: flex;
+  justify-content: space-around;
+
+  position: absolute;
+  bottom: 7px;
+  left: 0;
+  width: 100%;
+
+  border-top: 1px solid #ece9f5;
+  padding: 9px 2px 4px;
+
+  background: #fff;
+
+  font-size: 6px;
+  color: #7560e8;
+  font-weight: 700;
+}
+
+/* FLOATING ANIMATION */
+
+@keyframes duoFloat {
+  0%, 100% {
+    transform: rotate(-7deg) translateY(0);
+  }
+
+  50% {
+    transform: rotate(-7deg) translateY(-9px);
+  }
+}
+
+/* RESPONSIVE IPHONE DUO */
+
+@media (max-width: 800px) {
+  .duo-device {
+    margin-right: 0;
+  }
+}
+
+@media (max-width: 520px) {
+  .duo-device {
+    width: 300px;
+    height: 285px;
+    margin-right: 0;
+  }
+
+  .duo-welcome h2 {
+    font-size: 22px;
+  }
+
+  .duo-job-item {
+    padding: 7px 4px;
+  }
+}
+
+/* REAL IPHONE DUO IMAGE */
+
+.hero-visual {
+  min-height: 410px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: visible;
+}
+
+.duo-product-image {
+  display: block;
+  width: 100%;
+  max-width: 460px;
+  height: auto;
+  object-fit: contain;
+  position: relative;
+  z-index: 2;
+  filter: drop-shadow(0 20px 25px rgba(47, 35, 92, 0.16));
+  animation: duoImageFloat 4s ease-in-out infinite;
+}
+
+@keyframes duoImageFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@media (max-width: 800px) {
+  .duo-product-image {
+    max-width: 400px;
+  }
+}
+
+@media (max-width: 520px) {
+  .hero-visual {
+    min-height: 300px;
+  }
+
+  .duo-product-image {
+    max-width: 340px;
+  }
+}
+
+/* =================================
+   CAREERCONNECT IPHONE DUO IMAGE
+================================= */
+
+.hero-visual {
+  min-height: 410px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: visible;
+}
+
+.duo-product-image {
+  display: block;
+  width: 100%;
+  max-width: 460px;
+  height: auto;
+  object-fit: contain;
+  position: relative;
+  z-index: 2;
+
+  filter: drop-shadow(
+    0 20px 25px rgba(47, 35, 92, 0.16)
+  );
+
+  animation: duoImageFloat 4s ease-in-out infinite;
+}
+
+@keyframes duoImageFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@media (max-width: 800px) {
+  .duo-product-image {
+    max-width: 400px;
+  }
+}
+
+@media (max-width: 520px) {
+  .hero-visual {
+    min-height: 300px;
+  }
+
+  .duo-product-image {
+    max-width: 340px;
+  }
+}
+
+/* =========================================
+   PREMIUM CAREERCONNECT HERO DECORATIONS
+========================================= */
+
+.hero-visual {
+  position: relative;
+  min-height: 440px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: visible;
+}
+
+/* PHONE IMAGE */
+
+.duo-product-image {
+  width: 100%;
+  max-width: 460px;
+  height: auto;
+  object-fit: contain;
+  position: relative;
+  z-index: 3;
+
+  filter: drop-shadow(
+    0 25px 30px rgba(80, 57, 150, 0.22)
+  );
+
+  animation: duoImageFloat 4s ease-in-out infinite;
+}
+
+/* BACKGROUND GLOW */
+
+.phone-glow {
+  position: absolute;
+  width: 330px;
+  height: 330px;
+  border-radius: 50%;
+
+  background: radial-gradient(
+    circle,
+    rgba(151, 119, 255, 0.27),
+    rgba(151, 119, 255, 0.04) 65%,
+    transparent 75%
+  );
+
+  filter: blur(15px);
+  z-index: 1;
+}
+
+/* FLOATING INFORMATION CARDS */
+
+.hero-floating-card {
+  position: absolute;
+  z-index: 5;
+
+  display: flex;
+  align-items: center;
+  gap: 11px;
+
+  padding: 13px 17px;
+  background: rgba(255, 255, 255, 0.88);
+
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255,255,255,.9);
+
+  border-radius: 15px;
+
+  box-shadow:
+    0 12px 35px rgba(75, 55, 140, .12);
+
+  animation: cardFloat 4s ease-in-out infinite;
+}
+
+.hero-floating-card h3 {
+  font-size: 18px;
+  color: #19162e;
+  margin: 0;
+  font-weight: 800;
+}
+
+.hero-floating-card p {
+  font-size: 10px;
+  color: #89849d;
+  margin: 3px 0 0;
+}
+
+.mini-card-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+
+  display: grid;
+  place-items: center;
+}
+
+.purple-icon {
+  color: #7959e9;
+  background: #eee9ff;
+}
+
+.blue-icon {
+  color: #4385f5;
+  background: #e9f0ff;
+}
+
+/* CARD POSITIONS */
+
+.active-jobs-card {
+  top: 15%;
+  left: -7%;
+}
+
+.companies-card {
+  right: -5%;
+  bottom: 18%;
+  animation-delay: 1s;
+}
+
+/* HIRING NOW BADGE */
+
+.hiring-card {
+  position: absolute;
+  z-index: 5;
+
+  left: 0;
+  bottom: 9%;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  background: white;
+  padding: 10px 14px;
+
+  border-radius: 30px;
+
+  color: #51477d;
+  font-size: 10px;
+  font-weight: 700;
+
+  box-shadow: 0 8px 25px rgba(75, 55, 140, .12);
+}
+
+.hiring-dot,
+.live-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #45ca8c;
+  box-shadow: 0 0 0 4px rgba(69, 202, 140, .13);
+}
+
+/* FLOATING COMPANY BUBBLES */
+
+.company-bubble {
+  position: absolute;
+  z-index: 4;
+
+  width: 35px;
+  height: 35px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 11px;
+  background: white;
+
+  font-size: 17px;
+  font-weight: 900;
+
+  box-shadow: 0 8px 22px rgba(60, 45, 120, .13);
+
+  animation: cardFloat 4s ease-in-out infinite;
+}
+
+.bubble-google {
+  color: #4285F4;
+  top: 12%;
+  right: 13%;
+}
+
+.bubble-microsoft {
+  color: #00A4EF;
+  bottom: 13%;
+  right: 12%;
+  animation-delay: 1.3s;
+}
+
+.bubble-adobe {
+  color: #EB1000;
+  top: 45%;
+  left: -8%;
+  animation-delay: .7s;
+}
+
+/* DECORATIVE STARS */
+
+.hero-star {
+  position: absolute;
+  z-index: 2;
+  color: #8064e8;
+  font-size: 36px;
+  animation: starPulse 3s ease-in-out infinite;
+}
+
+.star-left {
+  left: 4%;
+  top: 35%;
+}
+
+.star-right {
+  right: 4%;
+  top: 25%;
+  font-size: 45px;
+  animation-delay: 1s;
+}
+
+/* ANIMATIONS */
+
+@keyframes cardFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+@keyframes starPulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: .65;
+  }
+
+  50% {
+    transform: scale(1.2);
+    opacity: 1;
+  }
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 800px) {
+  .hero-visual {
+    min-height: 400px;
+  }
+
+  .active-jobs-card {
+    left: 0;
+  }
+
+  .companies-card {
+    right: 0;
+  }
+
+  .bubble-adobe {
+    left: 0;
+  }
+}
+
+@media (max-width: 520px) {
+  .hero-visual {
+    min-height: 340px;
+  }
+
+  .duo-product-image {
+    max-width: 340px;
+  }
+
+  .hero-floating-card {
+    padding: 9px 11px;
+    gap: 7px;
+  }
+
+  .hero-floating-card h3 {
+    font-size: 14px;
+  }
+
+  .mini-card-icon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .active-jobs-card {
+    top: 3%;
+    left: -2%;
+  }
+
+  .companies-card {
+    right: -2%;
+    bottom: 9%;
+  }
+
+  .hiring-card {
+    left: 0;
+    bottom: 0;
+    font-size: 9px;
+  }
+
+  .company-bubble {
+    width: 29px;
+    height: 29px;
+  }
+}
+
+/* ==========================================
+   HERO SECTION - FINAL POSITIONING FIX
+========================================== */
+
+/* Hero visual container */
+.hero-visual {
+  position: relative;
+  min-height: 440px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: visible;
+}
+
+/* iPhone Duo */
+.hero-visual .duo-product-image {
+  width: 100%;
+  max-width: 430px;
+  height: auto;
+  object-fit: contain;
+  position: relative;
+  z-index: 3;
+  filter: drop-shadow(0 20px 25px rgba(60, 40, 120, 0.16));
+}
+
+/* Compact floating cards */
+.hero-visual .hero-floating-card {
+  position: absolute;
+  z-index: 5;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 9px;
+
+  width: max-content;
+  max-width: 155px;
+  height: auto;
+  min-height: 0;
+
+  padding: 10px 12px;
+  border-radius: 13px;
+
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(255, 255, 255, 0.9);
+
+  box-shadow: 0 8px 22px rgba(65, 45, 120, 0.10);
+
+  animation: cardFloat 4s ease-in-out infinite;
+}
+
+/* Card text */
+.hero-visual .hero-floating-card h3 {
+  font-size: 15px;
+  line-height: 1.2;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.hero-visual .hero-floating-card p {
+  font-size: 9px;
+  margin: 3px 0 0;
+  white-space: nowrap;
+}
+
+/* Smaller icons */
+.hero-visual .mini-card-icon {
+  width: 30px;
+  height: 30px;
+  min-width: 30px;
+  border-radius: 9px;
+}
+
+/* Left statistic card */
+.hero-visual .active-jobs-card {
+  top: 13%;
+  left: -2%;
+  bottom: auto;
+}
+
+/* Right statistic card */
+.hero-visual .companies-card {
+  top: 15%;
+  right: -2%;
+  bottom: auto;
+  animation-delay: 1s;
+}
+
+/* Hiring badge */
+.hero-visual .hiring-card {
+  position: absolute;
+  left: 2%;
+  bottom: 8%;
+  z-index: 5;
+
+  padding: 8px 12px;
+  font-size: 9px;
+  border-radius: 30px;
+
+  width: max-content;
+  height: auto;
+}
+
+/* Company bubbles */
+.hero-visual .company-bubble {
+  width: 29px;
+  height: 29px;
+  border-radius: 9px;
+  font-size: 14px;
+}
+
+.hero-visual .bubble-google {
+  top: 38%;
+  right: -1%;
+}
+
+.hero-visual .bubble-microsoft {
+  bottom: 12%;
+  right: 5%;
+}
+
+.hero-visual .bubble-adobe {
+  top: 43%;
+  left: -3%;
+}
+
+/* Decorative stars */
+.hero-visual .hero-star {
+  font-size: 29px;
+}
+
+/* Responsive adjustment */
+@media (max-width: 800px) {
+  .hero-visual .duo-product-image {
+    max-width: 390px;
+  }
+
+  .hero-visual .active-jobs-card {
+    left: 0;
+  }
+
+  .hero-visual .companies-card {
+    right: 0;
+  }
+}
+
+@media (max-width: 520px) {
+  .hero-visual {
+    min-height: 340px;
+  }
+
+  .hero-visual .duo-product-image {
+    max-width: 320px;
+  }
+
+  .hero-visual .hero-floating-card {
+    padding: 7px 9px;
+    gap: 6px;
+  }
+
+  .hero-visual .hero-floating-card h3 {
+    font-size: 12px;
+  }
+
+  .hero-visual .hero-floating-card p {
+    font-size: 8px;
+  }
+
+  .hero-visual .mini-card-icon {
+    width: 25px;
+    height: 25px;
+    min-width: 25px;
+  }
+
+  .hero-visual .active-jobs-card {
+    top: 3%;
+    left: 0;
+  }
+
+  .hero-visual .companies-card {
+    top: 3%;
+    right: 0;
+  }
+}
+
+/* ==========================================
+   CAREERCONNECT - RICH PURPLE BACKGROUND
+========================================== */
+
+/* Overall website background */
+body {
+  background: #f0ebff;
+}
+
+/* Main website background */
+.website {
+  background: #f0ebff;
+}
+
+/* Navbar background */
+.navbar {
+  background: #f0ebff;
+}
+
+/* Hero section */
+.hero {
+  background: linear-gradient(
+    135deg,
+    #e5ddff 0%,
+    #dcd0ff 50%,
+    #e8ddff 100%
+  );
+
+  border-radius: 28px;
+
+  margin-left: 24px;
+  margin-right: 24px;
+
+  width: calc(100% - 48px);
+
+  box-shadow: 0 15px 45px rgba(104, 76, 190, 0.07);
+}
+
+/* Trending jobs background */
+.trending-section {
+  background: #f0ebff;
+}
+
+/* Footer background */
+.footer {
+  background: #f0ebff;
+}
+
+/* Smooth transition */
+.hero,
+body,
+.website {
+  transition: background 0.3s ease;
+}
+
+/* Mobile adjustment */
+@media (max-width: 768px) {
+  .hero {
+    margin-left: 12px;
+    margin-right: 12px;
+    width: calc(100% - 24px);
+    border-radius: 20px;
+  }
+}
+
+/* =================================
+   NAVBAR - BIGGER NAVIGATION LINKS
+================================= */
+
+.nav-links {
+  gap: 30px;
+}
+
+.nav-links a {
+  font-size: 15px;
+  font-weight: 600;
+  padding: 10px 3px;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #7959e9;
+}
+
+/* Upload CV button */
+.upload-btn {
+  font-size: 14px;
+  padding: 14px 22px;
+  border-radius: 10px;
+}
+
+/* Responsive navbar */
+@media (max-width: 900px) {
+  .nav-links {
+    gap: 16px;
+  }
+
+  .nav-links a {
+    font-size: 13px;
+  }
+}
