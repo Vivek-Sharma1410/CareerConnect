@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import {
   Search,
@@ -11,6 +10,8 @@ import {
   X
 } from "lucide-react";
 
+import JobApplicationForm from "./components/JobApplicationForm";
+import { BrowserRouter, Routes, Route, useParams } from "react-router-dom";
 import "./App.css";
 
 // ================= JOB DATA =================
@@ -85,7 +86,23 @@ const categories = [
   "3D Illustrator"
 ];
 
-function App() {
+// ================= APPLICATION PAGE =================
+
+function ApplicationPage() {
+  const { jobId } = useParams();
+
+  const selectedJob = jobs.find(
+    (job) => job.id === Number(jobId)
+  );
+
+  if (!selectedJob) {
+    return <h2>Job not found!</h2>;
+  }
+
+  return <JobApplicationForm job={selectedJob} />;
+}
+
+function HomePage() {
   // ================= STATES =================
 
   const [search, setSearch] = useState("");
@@ -443,9 +460,12 @@ function App() {
                     {job.salary}
                   </strong>
 
-                  <button className="apply-btn">
-                    Apply Now
-                  </button>
+                  <a
+                    href={`/apply/${job.id}`}
+                    className="apply-btn"
+                  >
+                     Apply Now
+                  </a>
 
                 </div>
 
@@ -500,6 +520,17 @@ function App() {
       </footer>
 
     </div>
+  );
+}
+
+function App() {
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+        <Route path="/apply/:jobId" element={<ApplicationPage />} />
+      </Routes>
+    </BrowserRouter>
   );
 }
 

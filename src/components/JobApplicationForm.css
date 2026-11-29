@@ -1,0 +1,456 @@
+/* =================================
+   CAREERCONNECT APPLICATION PAGE
+================================= */
+
+
+.application-page {
+  min-height: 100vh;
+  padding: 55px 20px;
+  background:
+    radial-gradient(circle at 10% 15%, rgba(167, 139, 250, 0.25), transparent 30%),
+    radial-gradient(circle at 90% 80%, rgba(129, 140, 248, 0.22), transparent 30%),
+    linear-gradient(135deg, #f3edff, #e9e0ff, #f7f3ff);
+  font-family: Arial, sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+
+
+/* Page Heading */
+
+.application-page > h1 {
+  text-align: center;
+  font-size: 36px;
+  color: #292044;
+  margin-bottom: 12px;
+  font-weight: 800;
+}
+
+.application-page > p {
+  text-align: center;
+  color: #77718b;
+  font-size: 15px;
+  margin-bottom: 35px;
+}
+
+/* Selected Job Card */
+
+.selected-job {
+  max-width: 850px;
+  margin: 0 auto 25px;
+  padding: 22px 28px;
+  background: #ffffff;
+  border: 1px solid #e5ddff;
+  border-left: 5px solid #7952d6;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(70, 45, 120, 0.06);
+}
+
+.selected-job h3 {
+  color: #30234d;
+  font-size: 20px;
+  margin-bottom: 7px;
+}
+
+.selected-job p {
+  color: #77718b;
+  font-size: 14px;
+}
+
+/* Main Form */
+
+.application-page form {
+  max-width: 850px;
+  margin: auto;
+  padding: 35px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 10px 40px rgba(70, 45, 120, 0.09);
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+/* Section Headings */
+
+.application-page form h2 {
+  grid-column: 1 / -1;
+  color: #30234d;
+  font-size: 19px;
+  font-weight: 700;
+  margin-top: 12px;
+  margin-bottom: 3px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #eee8ff;
+}
+
+/* Form Fields */
+
+.application-page input,
+.application-page select,
+.application-page textarea {
+  width: 100%;
+  padding: 14px 15px;
+  border: 1px solid #ddd6ed;
+  border-radius: 9px;
+  outline: none;
+  background: #fcfbff;
+  color: #30234d;
+  font-size: 14px;
+  font-family: inherit;
+  transition: 0.25s ease;
+}
+
+.application-page input:focus,
+.application-page select:focus,
+.application-page textarea:focus {
+  border-color: #7952d6;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(121, 82, 214, 0.12);
+}
+
+.application-page input::placeholder,
+.application-page textarea::placeholder {
+  color: #9992aa;
+}
+
+/* Text Area */
+
+.application-page textarea {
+  grid-column: 1 / -1;
+  min-height: 110px;
+  resize: vertical;
+}
+
+/* Resume Upload */
+
+.application-page input[type="file"] {
+  grid-column: 1 / -1;
+  padding: 18px;
+  background: #f8f5ff;
+  border: 2px dashed #b9a5e8;
+  cursor: pointer;
+}
+
+.application-page input[type="file"]::file-selector-button {
+  background: #7952d6;
+  color: #ffffff;
+  border: none;
+  padding: 9px 15px;
+  border-radius: 7px;
+  margin-right: 15px;
+  cursor: pointer;
+}
+
+/* Submit Button */
+
+.application-page form button {
+  grid-column: 1 / -1;
+  width: 100%;
+  padding: 15px;
+  margin-top: 12px;
+  border: none;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #7952d6, #6037bd);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.application-page form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 18px rgba(96, 55, 189, 0.25);
+}
+
+/* Success Message */
+
+.application-page > form + p {
+  max-width: 850px;
+  margin: 20px auto;
+  padding: 15px;
+  background: #e9f9ef;
+  color: #168344;
+  border-radius: 9px;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 650px) {
+  .application-page {
+    padding: 35px 14px;
+  }
+
+  .application-page > h1 {
+    font-size: 27px;
+  }
+
+  .application-page form {
+    grid-template-columns: 1fr;
+    padding: 22px 17px;
+    gap: 14px;
+  }
+
+  .application-page form h2,
+  .application-page textarea,
+  .application-page input[type="file"],
+  .application-page form button {
+    grid-column: 1;
+  }
+
+  .selected-job {
+    padding: 18px;
+  }
+}
+/* Form Group */
+
+.form-group {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* Validation Error Messages */
+
+.error-message {
+  color: #dc2626;
+  font-size: 12px;
+  padding-left: 3px;
+}
+
+/* Invalid Input */
+
+.form-group input:has(+ .error-message) {
+  border-color: #dc2626;
+}
+.resume-success {
+  color: #168344;
+  font-size: 12px;
+  padding-left: 3px;
+}
+/* Declaration Section */
+
+.declaration-section {
+  grid-column: 1 / -1;
+  width: 100%;
+  margin-top: 8px;
+}
+
+.declaration-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: #504765;
+  font-size: 13px;
+  line-height: 1.6;
+  cursor: pointer;
+}
+
+.declaration-label input[type="checkbox"] {
+  width: 17px;
+  height: 17px;
+  margin-top: 2px;
+  accent-color: #7952d6;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+/* Success Confirmation Card */
+
+
+.success-card {
+  max-width: 850px;
+  margin: 25px auto;
+  padding: 40px 35px;
+  background: linear-gradient(145deg, #ffffff, #f8f5ff);
+  border: 1px solid rgba(167, 139, 250, 0.35);
+  border-radius: 24px;
+  text-align: center;
+  box-shadow:
+    0 20px 60px rgba(91, 55, 160, 0.13),
+    0 5px 15px rgba(91, 55, 160, 0.06);
+  animation: successAppear 0.6s ease;
+  position: relative;
+}
+
+@keyframes successAppear {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.success-card h2 {
+  color: #4c268f;
+  font-size: 25px;
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+
+.success-card p {
+  color: #716582;
+  line-height: 1.7;
+}
+
+
+
+.success-icon {
+  width: 78px;
+  height: 78px;
+  margin: 0 auto 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #a78bfa, #7042d8);
+  color: white;
+  border-radius: 24px;
+  font-size: 42px;
+  font-weight: bold;
+  box-shadow: 0 10px 25px rgba(112, 66, 216, 0.3);
+  transform: rotate(-5deg);
+}
+
+
+.success-card h2 {
+  color: #168344;
+  margin-bottom: 12px;
+}
+
+.success-card p {
+  color: #625d70;
+  line-height: 1.6;
+}
+
+.success-note {
+  font-size: 14px;
+  margin-top: 12px;
+}
+
+
+.back-home-btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 14px 32px;
+  background: linear-gradient(135deg, #9164ed, #6336bd);
+  color: white;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 700;
+  box-shadow: 0 8px 20px rgba(99, 54, 189, 0.25);
+  transition: all 0.3s ease;
+}
+
+.back-home-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 25px rgba(99, 54, 189, 0.35);
+}
+
+
+/* Application Summary */
+
+.application-summary {
+  max-width: 600px;
+  margin: 25px auto 5px;
+  padding: 22px;
+  background: #faf8ff;
+  border: 1px solid #e6ddff;
+  border-radius: 12px;
+  text-align: left;
+}
+
+
+/* Premium Application Summary */
+
+.application-summary {
+  max-width: 600px;
+  margin: 30px auto 10px;
+  padding: 25px;
+  background: linear-gradient(145deg, #f6f1ff, #ffffff);
+  border: 1px solid #ded0ff;
+  border-radius: 18px;
+  text-align: left;
+  box-shadow: 0 8px 25px rgba(91, 55, 160, 0.07);
+}
+
+.application-summary h3 {
+  color: #542e9d;
+  font-size: 19px;
+  margin-bottom: 18px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 14px 12px;
+  margin-bottom: 5px;
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid #eee7ff;
+  border-radius: 9px;
+  font-size: 13px;
+  transition: 0.25s ease;
+}
+
+.summary-row:hover {
+  background: #eee7ff;
+  transform: translateX(4px);
+}
+
+.summary-row span {
+  color: #827493;
+}
+
+.summary-row strong {
+  color: #49257f;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+  .success-card {
+    padding: 28px 16px;
+    border-radius: 18px;
+  }
+
+  .success-card h2 {
+    font-size: 21px;
+  }
+
+  .application-summary {
+    padding: 15px;
+  }
+
+  .summary-row {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .summary-row strong {
+    text-align: left;
+  }
+}
+
+
+/* Application Reference ID */
+
+.application-id-row {
+  background: linear-gradient(135deg, #eee6ff, #f8f4ff);
+  border: 1px solid #d8c5ff;
+  border-radius: 9px;
+  margin-bottom: 12px;
+}
+
+.application-id-row strong {
+  color: #693ac1;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
