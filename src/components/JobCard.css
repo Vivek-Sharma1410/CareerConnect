@@ -1,0 +1,321 @@
+/* =========================================
+   CAREERCONNECT - PREMIUM JOB CARD DESIGN
+========================================= */
+
+.job-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 310px;
+  padding: 20px 17px 17px;
+  overflow: hidden;
+
+  background: linear-gradient(145deg, #ffffff, #fcfaff);
+  border: 1px solid #e9e3fa;
+  border-radius: 17px;
+
+  box-shadow: 0 5px 18px rgba(76, 56, 145, 0.045);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+/* Purple accent at the top */
+
+.job-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+
+  background: linear-gradient(
+    90deg,
+    #7560e8,
+    #b49aff,
+    #ded2ff
+  );
+
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.job-card:hover {
+  transform: translateY(-8px);
+  border-color: #c9baff;
+  box-shadow: 0 18px 35px rgba(93, 70, 175, 0.13);
+}
+
+.job-card:hover::before {
+  opacity: 1;
+}
+
+/* CARD HEADER */
+
+.job-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Company Logo */
+
+.company-logo {
+  width: 48px;
+  height: 48px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 13px;
+  background: linear-gradient(145deg, #f5f2ff, #eeebfa);
+
+  border: 1px solid #eae5fa;
+
+  font-size: 27px;
+  font-weight: 900;
+
+  box-shadow: 0 4px 10px rgba(80, 60, 140, 0.06);
+}
+
+/* BOOKMARK BUTTON */
+
+.save-btn {
+  width: 36px;
+  height: 36px;
+
+  display: grid;
+  place-items: center;
+
+  border: 1px solid #eeeaf7;
+  border-radius: 50%;
+
+  background: #faf9ff;
+  color: #9690aa;
+
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.save-btn:hover {
+  background: #f0ebff;
+  color: #7560e8;
+  border-color: #d9ceff;
+  transform: scale(1.08);
+}
+
+.save-btn.saved {
+  background: #eee9ff;
+  color: #7560e8;
+  border-color: #d5caff;
+}
+
+/* JOB TAGS */
+
+.job-tags {
+  display: flex;
+  gap: 7px;
+  margin-top: 19px;
+  flex-wrap: wrap;
+}
+
+.job-tags span {
+  font-size: 9px;
+  font-weight: 700;
+
+  background: #e9f8ee;
+  color: #26844b;
+
+  padding: 6px 9px;
+  border-radius: 20px;
+
+  border: 1px solid #d8f0df;
+}
+
+.job-tags span:last-child {
+  background: #f0edff;
+  color: #715bd0;
+  border-color: #e4dcff;
+}
+
+/* JOB TITLE */
+
+.job-card h3 {
+  color: #211d38;
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1.45;
+
+  margin-top: 17px;
+}
+
+/* COMPANY NAME */
+
+.company-name {
+  color: #827d98;
+  font-size: 11px;
+  font-weight: 500;
+  margin-top: 6px;
+}
+
+/* LOCATION */
+
+.job-location {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  font-size: 10px;
+  color: #77718f;
+
+  margin-top: 17px;
+}
+
+.job-location svg {
+  color: #7560e8;
+  flex-shrink: 0;
+}
+
+/* CARD FOOTER */
+
+.job-card-bottom {
+  border-top: 1px solid #eeeaf6;
+
+  margin-top: auto;
+  padding-top: 15px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.job-card-bottom strong {
+  color: #211d38;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+/* APPLY BUTTON */
+
+.apply-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: linear-gradient(135deg, #7560e8, #9278f1);
+  color: white;
+
+  border: 1px solid transparent;
+  border-radius: 8px;
+
+  padding: 11px 8px;
+
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none;
+
+  cursor: pointer;
+
+  box-shadow: 0 5px 12px rgba(117, 96, 232, 0.18);
+
+  transition: all 0.25s ease;
+}
+
+.apply-btn:hover {
+  background: linear-gradient(135deg, #6048d0, #8065e8);
+  color: white;
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 8px 17px rgba(117, 96, 232, 0.28);
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 520px) {
+  .job-card {
+    min-height: 300px;
+    padding: 20px 18px;
+  }
+
+  .job-card h3 {
+    font-size: 16px;
+  }
+}
+
+
+/* VIEW DETAILS BUTTON */
+
+.details-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+
+  padding: 10px 8px;
+
+  background: #f1edff;
+  color: #7057dc;
+
+  border: 1px solid #e0d7ff;
+  border-radius: 8px;
+
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none;
+
+  transition: all 0.25s ease;
+}
+
+.details-btn:hover {
+  background: #e7e0ff;
+  border-color: #bcaaff;
+  transform: translateY(-2px);
+}
+
+
+/* Fix Apply Now button visibility */
+
+.job-card .job-card-bottom .apply-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 42px;
+  box-sizing: border-box;
+  background: #7658e8 !important;
+  color: #ffffff !important;
+  border: 1px solid #7658e8 !important;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+  opacity: 1 !important;
+  visibility: visible !important;
+  transition: all 0.25s ease;
+}
+
+.job-card .job-card-bottom .apply-btn:hover {
+  background: #6042d1 !important;
+  color: #ffffff !important;
+  border-color: #6042d1 !important;
+  transform: translateY(-2px);
+}
+
+.company-name-link {
+  display: inline-block;
+  text-decoration: none;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.company-name-link:hover {
+  color: #7658e8;
+  text-decoration: underline;
+}

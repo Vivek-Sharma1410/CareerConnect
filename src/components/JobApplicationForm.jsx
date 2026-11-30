@@ -194,6 +194,79 @@ const handleSubmit = (e) => {
 
   setApplicationId(newApplicationId);
   setSubmittedAt(submissionDate);
+  // Get previously submitted applications
+let existingApplications = [];
+
+try {
+  const savedApplications = localStorage.getItem(
+    "careerConnectApplications"
+  );
+
+  existingApplications = savedApplications
+    ? JSON.parse(savedApplications)
+    : [];
+
+  if (!Array.isArray(existingApplications)) {
+    existingApplications = [];
+  }
+} catch (error) {
+  console.error("Error reading applications:", error);
+}
+
+// Create a new application record
+const newApplication = {
+  applicationId: newApplicationId,
+  jobId: job.id,
+  jobTitle: job.title,
+  company: job.company,
+  location: job.location,
+  salary: job.salary,
+
+  candidateName: formData.fullName,
+  email: formData.email,
+  phone: formData.phone,
+  qualification: formData.qualification,
+  college: formData.college,
+  graduationYear: formData.graduationYear,
+  cgpa: formData.cgpa,
+  experience: formData.experience,
+  skills: formData.skills,
+  portfolio: formData.portfolio,
+
+  resumeName: resume.name,
+  submittedAt: submissionDate,
+
+  // Initial application status
+  status: "Pending",
+
+  // Application status history
+  timeline: [
+    {
+      status: "Pending",
+      date: submissionDate,
+      note: "Application submitted successfully."
+    }
+  ]
+};
+
+// Save the application in localStorage
+try {
+  const updatedApplications = [
+    ...existingApplications,
+    newApplication
+  ];
+
+  localStorage.setItem(
+    "careerConnectApplications",
+    JSON.stringify(updatedApplications)
+  );
+
+  console.log("Application saved successfully!");
+} catch (error) {
+  console.error("Error saving application:", error);
+  alert("Unable to save your application. Please try again.");
+  return;
+}
 
   console.log("Application ID:", newApplicationId);
   console.log("Submission Date:", submissionDate);

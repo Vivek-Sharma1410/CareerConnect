@@ -1,0 +1,155 @@
+.saved-jobs-page {
+  min-height: 100vh;
+  background: #f7f7fc;
+  color: #25233a;
+}
+
+.saved-navbar {
+  min-height: 70px;
+  padding: 0 7%;
+  background: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eceaf3;
+}
+
+.saved-logo {
+  font-size: 23px;
+  font-weight: 800;
+  color: #28243c;
+  text-decoration: none;
+}
+
+.saved-logo span {
+  color: #7857e8;
+}
+
+.saved-back-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #6953cf;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.saved-container {
+  width: 90%;
+  max-width: 1250px;
+  margin: 40px auto;
+}
+
+.saved-heading {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.saved-heading-icon {
+  width: 55px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  background: #eee9ff;
+  color: #7658e8;
+  border-radius: 14px;
+}
+
+.saved-heading h1 {
+  margin: 0 0 6px;
+  font-size: 28px;
+}
+
+.saved-heading p {
+  margin: 0;
+  color: #858298;
+  font-size: 14px;
+}
+
+.saved-count {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #6953cf;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.saved-jobs-grid {
+  margin-top: 0;
+}
+
+.saved-empty-state {
+  min-height: 330px;
+  padding: 35px 20px;
+  background: #fff;
+  border: 1px solid #eceaf3;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.empty-bookmark-icon {
+  width: 75px;
+  height: 75px;
+  display: grid;
+  place-items: center;
+  background: #f2efff;
+  color: #7658e8;
+  border-radius: 50%;
+  margin-bottom: 18px;
+}
+
+.saved-empty-state h2 {
+  margin: 0 0 10px;
+  font-size: 22px;
+}
+
+.saved-empty-state p {
+  max-width: 420px;
+  color: #858298;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.explore-jobs-btn {
+  margin-top: 12px;
+  padding: 12px 22px;
+  background: #7658e8;
+  color: #fff;
+  border-radius: 9px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  transition: 0.2s;
+}
+
+.explore-jobs-btn:hover {
+  background: #6042d1;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+  .saved-navbar {
+    padding: 0 5%;
+  }
+
+  .saved-container {
+    width: 92%;
+    margin: 25px auto;
+  }
+
+  .saved-heading h1 {
+    font-size: 23px;
+  }
+
+  .saved-heading p {
+    font-size: 12px;
+  }
+}
