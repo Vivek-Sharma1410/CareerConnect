@@ -1995,3 +1995,41 @@ body,
     min-width: 0;
   }
 }
+
+/* Logged-in User Name */
+.nav-user {
+  color: #29234f;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  padding: 9px 12px;
+  background: #f1edff;
+  border-radius: 10px;
+}
+
+/* Premium Logout Button */
+.nav-logout-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #6941d9, #9562ed);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(105, 65, 217, 0.18);
+}
+
+.nav-logout-btn:hover {
+  background: linear-gradient(135deg, #5630c5, #804be0);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(105, 65, 217, 0.28);
+}
+
+.nav-logout-btn:active {
+  transform: scale(0.97);
+}

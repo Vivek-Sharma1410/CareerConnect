@@ -1,0 +1,418 @@
+.manage-jobs-page {
+  min-height: 100vh;
+  padding: 38px 5%;
+  background: #f7f5ff;
+  color: #211d35;
+}
+
+.manage-jobs-heading {
+  margin-bottom: 28px;
+}
+
+.manage-jobs-heading > span {
+  color: #7650dc;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.manage-jobs-heading h1 {
+  margin: 8px 0;
+  font-size: 30px;
+}
+
+.manage-jobs-heading p,
+.manage-jobs-toolbar p {
+  color: #858195;
+  font-size: 13px;
+}
+
+.manage-jobs-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 32px;
+}
+
+.manage-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 22px;
+  background: #fff;
+  border: 1px solid #eeeaf8;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(45, 30, 90, 0.04);
+}
+
+.manage-stat-card > svg {
+  width: 42px;
+  height: 42px;
+  padding: 11px;
+  color: #7650dc;
+  background: #f0ebff;
+  border-radius: 11px;
+}
+
+.manage-stat-card div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.manage-stat-card strong {
+  font-size: 24px;
+}
+
+.manage-stat-card span {
+  color: #858195;
+  font-size: 12px;
+}
+
+.manage-jobs-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 20px;
+}
+
+.manage-jobs-toolbar h2 {
+  margin: 0 0 5px;
+  font-size: 19px;
+}
+
+.manage-jobs-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 280px;
+  padding: 0 13px;
+  background: #fff;
+  border: 1px solid #e8e3f2;
+  border-radius: 9px;
+}
+
+.manage-jobs-search svg {
+  color: #8a82a1;
+}
+
+.manage-jobs-search input {
+  width: 100%;
+  height: 42px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #29243b;
+  font-size: 13px;
+}
+
+.manage-jobs-list {
+  display: grid;
+  gap: 16px;
+}
+
+.manage-job-card {
+  padding: 22px;
+  background: #fff;
+  border: 1px solid #eeeaf8;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(45, 30, 90, 0.04);
+}
+
+.manage-job-top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.manage-company-icon {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background: #f0ebff;
+  color: #7650dc;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.manage-job-title {
+  flex: 1;
+}
+
+.manage-job-title h3 {
+  margin: 0 0 5px;
+  font-size: 16px;
+}
+
+.manage-job-title p {
+  margin: 0;
+  color: #858195;
+  font-size: 12px;
+}
+
+.manage-status {
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.manage-status.active {
+  color: #16804a;
+  background: #e8f8ef;
+}
+
+.manage-status.closed {
+  color: #b54745;
+  background: #fff0ef;
+}
+
+.manage-job-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin: 20px 0;
+  padding: 15px 0;
+  border-top: 1px solid #f0edf5;
+  border-bottom: 1px solid #f0edf5;
+}
+
+.manage-job-details span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #777286;
+  font-size: 12px;
+}
+
+.manage-job-details svg {
+  color: #7650dc;
+}
+
+.manage-job-actions,
+.manage-edit-actions,
+.manage-confirm-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.manage-job-actions button,
+.manage-edit-actions button,
+.manage-confirm-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 38px;
+  padding: 0 15px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.manage-edit-button,
+.manage-save-button {
+  color: #fff;
+  background: #7650dc;
+  border: 1px solid #7650dc;
+}
+
+.manage-edit-button:hover,
+.manage-save-button:hover {
+  background: #6240c3;
+}
+
+.manage-status-button {
+  color: #6240c3;
+  background: #f2edff;
+  border: 1px solid #e4dcff;
+}
+
+.manage-delete-button {
+  color: #c43f3f;
+  background: #fff;
+  border: 1px solid #f0caca;
+}
+
+.manage-cancel-button {
+  color: #625d70;
+  background: #fff;
+  border: 1px solid #e3dfeb;
+}
+
+.manage-confirm-delete {
+  color: #fff;
+  background: #c43f3f;
+  border: 1px solid #c43f3f;
+}
+
+.manage-jobs-empty {
+  padding: 65px 20px;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #eeeaf8;
+  border-radius: 14px;
+}
+
+.manage-jobs-empty svg {
+  color: #7650dc;
+}
+
+.manage-jobs-empty h3 {
+  margin: 15px 0 7px;
+}
+
+.manage-jobs-empty p {
+  color: #858195;
+  font-size: 13px;
+}
+
+.manage-job-edit-form h3 {
+  margin: 0;
+}
+
+.manage-edit-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.manage-icon-button {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  color: #625d70;
+  background: #f5f3fa;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.manage-edit-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.manage-edit-grid label,
+.manage-edit-description {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  color: #514b62;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.manage-edit-grid input,
+.manage-edit-grid select,
+.manage-edit-description textarea {
+  width: 100%;
+  padding: 11px 12px;
+  color: #29243b;
+  background: #fcfbff;
+  border: 1px solid #e5e0ee;
+  border-radius: 8px;
+  outline: none;
+  font: inherit;
+  font-weight: 400;
+}
+
+.manage-edit-grid input:focus,
+.manage-edit-grid select:focus,
+.manage-edit-description textarea:focus {
+  border-color: #7650dc;
+}
+
+.manage-edit-description {
+  margin-top: 17px;
+}
+
+.manage-edit-description textarea {
+  resize: vertical;
+}
+
+.manage-edit-actions {
+  margin-top: 18px;
+}
+
+.manage-confirm-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(25, 20, 40, 0.5);
+}
+
+.manage-confirm-box {
+  width: min(100%, 400px);
+  padding: 28px;
+  text-align: center;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(20, 15, 40, 0.2);
+}
+
+.manage-confirm-icon {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  margin: 0 auto 15px;
+  color: #c43f3f;
+  background: #fff0ef;
+  border-radius: 50%;
+}
+
+.manage-confirm-box h3 {
+  margin: 0 0 9px;
+}
+
+.manage-confirm-box p {
+  color: #858195;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.manage-confirm-actions {
+  justify-content: center;
+  margin-top: 22px;
+}
+
+@media (max-width: 700px) {
+  .manage-jobs-page {
+    padding: 28px 4%;
+  }
+
+  .manage-jobs-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .manage-jobs-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .manage-jobs-search {
+    width: 100%;
+  }
+
+  .manage-edit-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .manage-job-details {
+    gap: 12px;
+  }
+}
