@@ -66,11 +66,12 @@ Screenshots below show the current application interface.
 
 ### Home page
 
-![CareerConnect home page](docs/screenshots/01-homepage.webp)
+![CareerConnect home page](docs/screenshots/02-trending-jobs.webp)
+
 
 ### Trending jobs, search, and filters
 
-![Trending jobs and filters](docs/screenshots/02-trending-jobs.webp)
+![Trending jobs and filters](docs/screenshots/01-homepage.webp)
 
 ### Login and registration
 
